@@ -1,5 +1,5 @@
 {% set name = "pytest-testinfra" %}
-{% set version = "10.2.2" %}
+{% set version = "11.0.0" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 537fd5eb88da618c1f461248aa20594cf8d44512e8519b239837e83875e1e9cd
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: 715da9377f65c951bd1d47d73b12a283281ad6947b2b0a6a58fdc89eb3be959e
 
 build:
   number: 0
